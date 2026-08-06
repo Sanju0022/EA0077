@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Large generated artifacts (uncomment if you don't want to version model binaries)
+# artifacts/*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
